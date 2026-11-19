@@ -22,3 +22,25 @@
 | 18 | Mounting Screws | Stainless Steel, M3 Screws and Nuts | 1 Set |
 | 19 | Adhesive | Hot Melt Glue Sticks | 1 Pack |
 | 20 | Gears | Helical Gear (60T), Ring Gear (20 mm) | 1 Set |
+
+
+
+
+
+<img width="920" height="1280" alt="sid" src="https://github.com/user-attachments/assets/e3ad4385-6756-47e5-8397-2bbe237c76eb" />
+
+
+
+
+<img width="985" height="1280" alt="siddu" src="https://github.com/user-attachments/assets/3d59b8c0-fb89-4f07-98cf-d7cab0418914" />
+
+
+<img width="908" height="1280" alt="gesr" src="https://github.com/user-attachments/assets/3e138879-5feb-45d3-b5d9-38d7cbe975aa" />
+
+
+
+
+<img width="1023" height="1280" alt="sidu" src="https://github.com/user-attachments/assets/504a093b-4ad6-48f2-9b60-eaba8ae9dd81" />
+
+
+
